@@ -1,3 +1,2 @@
-Copyright © SmartDose 2024
+Copyright © SmartDose 2024 -
 contact@smartdose.eu
-smartdoseu.eu

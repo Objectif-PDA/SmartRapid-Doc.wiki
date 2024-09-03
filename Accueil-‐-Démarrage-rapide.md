@@ -7,7 +7,7 @@ Le logiciel SmartRapid a été conçu pour être relativement simple d'utilisati
 
 ### Lancement du logiciel :
 - Le logiciel SmartRapid doit être lancé après le démarrage de la machine SmartRapid T90.
-- Assurez-vous que la machine est correctement connectée au PC à l'aide d'un connecteur USB A vers USB B.
+- Assurez-vous que la machine est correctement connectée au PC à l'aide d'un connecteur [USB A vers USB B](https://www.boulanger.com/ref/8009693?store=F542&xtor=SEC-10234).
 
 ### Initialisation :
 - Lors du lancement du logiciel, si la connexion avec la machine est établie correctement, un son indiquera l'initialisation du plateau de la machine. Vous devriez par la suite retrouver l'interface principale du logiciel comme sur la capture d'écran ci-dessous. À ce niveau, le logiciel est prêt à recevoir de nouvelles productions par l'intermédiaire de l'API Rest ou par connexion TCP.

@@ -1,0 +1,1 @@
+Copyright © SmartDose 2024

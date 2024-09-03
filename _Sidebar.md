@@ -1,1 +1,1 @@
-[Contacter SmartDose](mailto:contact@smartdose.eu)
+[Contacter SmartDose Par Email](mailto:contact@smartdose.eu)
